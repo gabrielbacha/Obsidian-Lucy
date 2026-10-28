@@ -488,9 +488,17 @@ body:not(.typora-export) #write p:has(> br:only-child)::before {
 	margin: 1em 0;
 }
 
+/* Wide tables scroll sideways inside the text column instead of squashing columns. */
+#write figure.md-table-fig,
+#write figure.table-figure {
+	max-width: 100%;
+	overflow-x: auto;
+	padding-bottom: 6px;
+}
+
 #write table {
 	width: auto;
-	max-width: 100%;
+	max-width: none;
 	margin: 0;
 	border: 0;
 	border-collapse: collapse;
@@ -500,6 +508,9 @@ body:not(.typora-export) #write p:has(> br:only-child)::before {
 
 #write table th,
 #write table td {
+	/* Cells keep a usable width; long text wraps at max-width. */
+	min-width: 6em;
+	max-width: 32em;
 	padding: 4px 10px;
 	border: 0;
 	border-right: 1px solid var(--lucy-table-grid);
@@ -873,6 +884,20 @@ footer.ty-footer {
 		left: 0;
 		width: 100%;
 		transform: none;
+	}
+
+	#write figure.md-table-fig,
+	#write figure.table-figure {
+		overflow-x: visible;
+	}
+
+	#write table {
+		max-width: 100%;
+	}
+
+	#write table th,
+	#write table td {
+		min-width: 0;
 	}
 
 	#write pre:not(.md-meta-block),

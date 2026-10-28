@@ -92,6 +92,13 @@ Formatting markers should remain subdued while the text itself stays legible. Th
 | Row two | centered | $12 |
 | Zebra-free | subtle hover | $1,600 |
 
+A wide table scrolls sideways inside the text column. Cells keep a usable width.
+
+| Task | Owner | Status | Priority | Start | Due | Budget | Notes | Next action | Link |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Draft proposal | Gabriel | In progress | High | 2026-10-01 | 2026-11-15 | $2,400 | Waiting for the client's figures before the cost section is complete. | Send the questions list | example.com |
+| Review contract |  |  |  |  |  |  |  |  |  |
+
 ## Code and syntax highlighting
 
 Inline `code` uses Lucy's red code color.
