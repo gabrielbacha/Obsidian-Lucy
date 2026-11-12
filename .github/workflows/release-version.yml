@@ -1,88 +1,31 @@
 name: Publish new theme version
 
 on:
-  push:
-    # Sequence of patterns matched against refs/tags
-    tags:
-      - "[0-9]*.[0-9]*.[0-9]*"
+    push:
+        tags:
+            - "[0-9]*.[0-9]*.[0-9]*"
+
+concurrency:
+    group: lucy-release-${{ github.ref }}
+    cancel-in-progress: false
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-
-    steps:
-      - uses: actions/checkout@v3
-      - name: Validate release tag
-        env:
-          RELEASE_TAG: ${{ github.ref_name }}
-        run: |
-          MANIFEST_VERSION=$(node -p "require('./manifest.json').version")
-          if [ "$RELEASE_TAG" != "$MANIFEST_VERSION" ]; then
-            echo "Release tag '$RELEASE_TAG' must exactly match manifest version '$MANIFEST_VERSION'."
-            exit 1
-          fi
-      - name: Bundle
-        id: bundle
-        run: |
-          ls
-          echo "::set-output name=tag_name::$(git tag --sort version:refname | tail -n 1)"
-      - name: Bundle Typora theme
-        working-directory: typora
-        run: zip -r ../lucy-typora.zip lucy-light.css lucy-dark.css lucy README.md
-      - name: Bundle Zed theme
-        working-directory: zed
-        run: zip -r ../lucy-zed.zip lucy.json README.md
-      - name: Create Release
-        id: create_release
-        uses: actions/create-release@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          VERSION: ${{ github.ref }}
-        with:
-          tag_name: ${{ github.ref_name }}
-          release_name: ${{ github.ref_name }}
-          draft: false
-          prerelease: false
-          body: "More software, tools, and ideas: [gabrielbacha.com](https://www.gabrielbacha.com/?utm_source=github&utm_medium=referral&utm_campaign=obsidian_assets&utm_content=lucy_theme_release)"
-      - name: Upload manifest.json
-        id: upload-manifest
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }}
-          asset_path: ./manifest.json
-          asset_name: manifest.json
-          asset_content_type: application/json
-      - name: Upload theme.css
-        id: upload-css
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }}
-          asset_path: ./theme.css
-          asset_name: theme.css
-          asset_content_type: text/css
-      - name: Upload Typora theme
-        id: upload-typora
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }}
-          asset_path: ./lucy-typora.zip
-          asset_name: lucy-typora.zip
-          asset_content_type: application/zip
-      - name: Upload Zed theme
-        id: upload-zed
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }}
-          asset_path: ./lucy-zed.zip
-          asset_name: lucy-zed.zip
-          asset_content_type: application/zip
+    build:
+        runs-on: ubuntu-latest
+        permissions:
+            contents: write
+        steps:
+            - uses: actions/checkout@v4
+            - name: Test release safety
+              run: node --test tests/*.test.mjs
+            - name: Bundle Typora theme
+              working-directory: typora
+              run: zip -r ../lucy-typora.zip lucy-light.css lucy-dark.css lucy README.md
+            - name: Bundle Zed theme
+              working-directory: zed
+              run: zip -r ../lucy-zed.zip lucy.json README.md
+            - name: Upload and verify draft assets before publication
+              env:
+                  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+                  RELEASE_TAG: ${{ github.ref_name }}
+              run: node scripts/release.mjs --tag "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY"

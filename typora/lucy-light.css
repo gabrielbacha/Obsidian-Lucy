@@ -16,7 +16,8 @@
 	--lucy-background-secondary: #f7f7f7;
 	--lucy-background-modifier: #eeeeee;
 	--lucy-text: #2e3338;
-	--lucy-text-muted: #6f7378;
+	--lucy-text-muted: #64696e;
+	--lucy-text-subtle: #6a6a6a;
 	--lucy-base-100: #000000;
 	--lucy-base-70: #5c5c5c;
 	--lucy-base-60: #777777;
@@ -24,7 +25,7 @@
 	--lucy-selection: rgba(124, 92, 231, 0.2);
 	--lucy-highlight: rgba(255, 208, 0, 0.4);
 	--lucy-highlight-bright: rgba(249, 249, 95, 0.851);
-	--lucy-code: rgb(235, 87, 87);
+	--lucy-code: #bb3535;
 	--lucy-code-background: #f7f7f7;
 	--lucy-callout-strength: 53%;
 	--lucy-sidebar: #f6f6f6;

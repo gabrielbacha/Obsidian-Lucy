@@ -16,6 +16,7 @@
 	--lucy-background-secondary: #262626;
 	--lucy-background-modifier: #303030;
 	--lucy-text: #dcddde;
+	--lucy-text-subtle: #aaaaaa;
 	--lucy-text-muted: #a0a0a0;
 	--lucy-base-100: #ffffff;
 	--lucy-base-70: #c2c2c2;
@@ -24,7 +25,7 @@
 	--lucy-selection: rgba(147, 206, 255, 0.22);
 	--lucy-highlight: rgba(255, 208, 0, 0.25);
 	--lucy-highlight-bright: rgba(194, 178, 55, 0.72);
-	--lucy-code: rgb(235, 95, 95);
+	--lucy-code: #ff7373;
 	--lucy-code-background: #282828;
 	--lucy-callout-strength: 100%;
 	--lucy-sidebar: #191919;

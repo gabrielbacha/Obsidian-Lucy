@@ -106,9 +106,12 @@ If you're modifying or contributing to the theme:
 1. Clone this repository into your vault's theme folder: `.obsidian/themes/Lucy`
 2. Run your developer tools or editor of choice. All styling is configured directly in `theme.css`.
 3. To draft and publish a new version:
-   - Run `npm run release` to automatically bump the patch version, update all configuration files (`manifest.json` and `versions.json`), create a Git commit and tag, and push them to GitHub.
+   - Run `npm run prepare-release` to prepare the next patch version locally. This updates the package, manifest, supported-version map and theme header. Review and commit those files with the release assets. After public approval, `npm run release` creates and pushes the exact prepared version tag from a clean checkout; it does not bump the version.
    - For custom version bumps (minor or major), run `npm version minor` or `npm version major`.
-   - The GitHub Actions workflow will automatically capture the pushed tag, create a new GitHub Release, upload the Obsidian `manifest.json` and `theme.css` assets, and attach install-ready `lucy-typora.zip` and `lucy-zed.zip` packages.
+   - The version script validates `manifest.json`, `versions.json`, and the single `theme.css` version header before replacing files. A failed replacement restores the original bytes. A stopped transaction retains a recovery journal; a separate edit requires review before recovery.
+   - The GitHub Actions workflow builds both ZIP files, then creates or reuses a draft for the exact tag. It uploads all four assets and downloads them to check their SHA-256 checksums before publication. A failed upload leaves the release as a draft. Re-run the same tag to repair its draft assets. A complete public release is checked without changes; an incomplete public release requires a separate repair decision.
+
+Run `node --test tests/*.test.mjs` to test these failure paths with generated files and a local fake release service. This command does not create tags, push, or publish a release.
 
 ---
 

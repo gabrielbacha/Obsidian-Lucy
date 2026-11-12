@@ -30,7 +30,7 @@
         "ghost_element.disabled": "#00000000",
         "text": "#2e3338ff",
         "text.muted": "#6d7176ff",
-        "text.placeholder": "#9b9b9bff",
+        "text.placeholder": "#6a6a6aff",
         "text.disabled": "#9b9b9bff",
         "text.accent": "#6846d6ff",
         "icon": "#5c6065ff",
@@ -171,10 +171,10 @@
             "color": "#9c6a00ff"
           },
           "comment": {
-            "color": "#9b9b9bff"
+            "color": "#6a6a6aff"
           },
           "comment.doc": {
-            "color": "#777777ff"
+            "color": "#64696eff"
           },
           "constant": {
             "color": "#9c6a00ff"
@@ -224,7 +224,7 @@
             "color": "#167c80ff"
           },
           "predictive": {
-            "color": "#9b9b9bff",
+            "color": "#6a6a6aff",
             "font_style": "italic"
           },
           "preproc": {
@@ -243,13 +243,13 @@
             "color": "#5c5c5cff"
           },
           "punctuation.delimiter": {
-            "color": "#777777ff"
+            "color": "#6a6a6aff"
           },
           "punctuation.list_marker": {
-            "color": "#9b9b9bff"
+            "color": "#6a6a6aff"
           },
           "punctuation.markup": {
-            "color": "#9b9b9bff"
+            "color": "#6a6a6aff"
           },
           "punctuation.special": {
             "color": "#c74444ff"
@@ -336,7 +336,7 @@
         "ghost_element.disabled": "#00000000",
         "text": "#dcdddeff",
         "text.muted": "#a0a0a0ff",
-        "text.placeholder": "#777777ff",
+        "text.placeholder": "#9b9b9bff",
         "text.disabled": "#777777ff",
         "text.accent": "#93ceffff",
         "icon": "#c2c2c2ff",
@@ -477,7 +477,7 @@
             "color": "#d7ba7dff"
           },
           "comment": {
-            "color": "#777777ff"
+            "color": "#9b9b9bff"
           },
           "comment.doc": {
             "color": "#9b9b9bff"
@@ -530,7 +530,7 @@
             "color": "#7ed2cfff"
           },
           "predictive": {
-            "color": "#777777ff",
+            "color": "#9b9b9bff",
             "font_style": "italic"
           },
           "preproc": {
@@ -552,10 +552,10 @@
             "color": "#9b9b9bff"
           },
           "punctuation.list_marker": {
-            "color": "#777777ff"
+            "color": "#9b9b9bff"
           },
           "punctuation.markup": {
-            "color": "#777777ff"
+            "color": "#9b9b9bff"
           },
           "punctuation.special": {
             "color": "#eb5f5fff"

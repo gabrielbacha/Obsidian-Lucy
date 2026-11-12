@@ -3,7 +3,7 @@
  * A clean, spacious, Notion-inspired theme for clear thinking
  *
  * Author: Gabriel
- * Version: 1.0.12
+ * Version: 1.0.13
  */
 
 /* ===================================================
@@ -27,16 +27,19 @@ body {
   --h1-text-color: color-mix(in srgb, var(--color-accent) 65%, var(--color-base-100));
   --h2-text-color: color-mix(in srgb, var(--color-accent) 85%, var(--color-base-100));
   --h3-text-color: color-mix(in srgb, var(--color-accent) 100%, transparent);
-  --h4-text-color: color-mix(in srgb, var(--color-accent) 70%, transparent);
+  --h4-text-color: color-mix(in srgb, var(--color-accent) 45%, var(--color-base-100));
   --h5-text-color: color-mix(in srgb, var(--color-accent) 25%, var(--color-base-70));
   --h6-text-color: color-mix(in srgb, var(--color-accent) 25%, var(--color-base-60));
 
-  --code-normal: rgb(235, 87, 87);
+  --code-normal: #bb3535;
   --text-highlight-bg: rgba(255, 208, 0, 0.4);
   --text-highlight-bright-bg: rgba(249, 249, 95, 0.851);
   --code-tag: var(--color-base-70);
   --code-function: var(--color-base-70);
   --list-marker-color: var(--color-base-50);
+
+  --code-comment: #64696e;
+  --text-faint: #6a6a6a;
 
   /* Links */
   --text-accent: color-mix(in srgb, var(--color-accent) 85%, var(--color-base-100));
@@ -76,17 +79,19 @@ body {
 }
 
 .theme-dark {
+  --code-comment: #aaaaaa;
+  --text-faint: #aaaaaa;
   --h1-line-color: color-mix(in srgb, var(--color-accent) 10%, rgba(255, 255, 255, 0.15));
   --h2-line-color: color-mix(in srgb, var(--color-accent) 10%, rgba(255, 255, 255, 0.2));
 
   --h1-text-color: color-mix(in srgb, var(--color-accent) 65%, var(--color-base-100));
   --h2-text-color: color-mix(in srgb, var(--color-accent) 85%, var(--color-base-100));
   --h3-text-color: color-mix(in srgb, var(--color-accent) 100%, transparent);
-  --h4-text-color: color-mix(in srgb, var(--color-accent) 70%, transparent);
+  --h4-text-color: color-mix(in srgb, var(--color-accent) 45%, var(--color-base-100));
   --h5-text-color: color-mix(in srgb, var(--color-accent) 25%, var(--color-base-70));
   --h6-text-color: color-mix(in srgb, var(--color-accent) 25%, var(--color-base-60));
 
-  --code-normal: rgb(235, 95, 95);
+  --code-normal: #ff7373;
   --text-highlight-bg: rgba(255, 208, 0, 0.25);
   --text-highlight-bright-bg: var(--text-highlight-bg);
   --code-tag: var(--color-base-70);

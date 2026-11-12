@@ -16,7 +16,8 @@
 	--lucy-background-secondary: #f7f7f7;
 	--lucy-background-modifier: #eeeeee;
 	--lucy-text: #2e3338;
-	--lucy-text-muted: #6f7378;
+	--lucy-text-muted: #64696e;
+	--lucy-text-subtle: #6a6a6a;
 	--lucy-base-100: #000000;
 	--lucy-base-70: #5c5c5c;
 	--lucy-base-60: #777777;
@@ -24,7 +25,7 @@
 	--lucy-selection: rgba(124, 92, 231, 0.2);
 	--lucy-highlight: rgba(255, 208, 0, 0.4);
 	--lucy-highlight-bright: rgba(249, 249, 95, 0.851);
-	--lucy-code: rgb(235, 87, 87);
+	--lucy-code: #bb3535;
 	--lucy-code-background: #f7f7f7;
 	--lucy-callout-strength: 53%;
 	--lucy-sidebar: #f6f6f6;
@@ -47,9 +48,9 @@
 	--lucy-h1-text: color-mix(in srgb, var(--lucy-accent) 65%, var(--lucy-base-100));
 	--lucy-h2-text: color-mix(in srgb, var(--lucy-accent) 85%, var(--lucy-base-100));
 	--lucy-h3-text: var(--lucy-accent);
-	--lucy-h4-text: color-mix(in srgb, var(--lucy-accent) 70%, transparent);
-	--lucy-h5-text: color-mix(in srgb, var(--lucy-accent) 25%, var(--lucy-base-70));
-	--lucy-h6-text: color-mix(in srgb, var(--lucy-accent) 25%, var(--lucy-base-60));
+	--lucy-h4-text: color-mix(in srgb, var(--lucy-accent) 45%, var(--lucy-base-100));
+	--lucy-h5-text: var(--lucy-h4-text);
+	--lucy-h6-text: var(--lucy-h4-text);
 
 	--monospace: "SFMono-Regular", "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
 }
@@ -229,14 +230,14 @@ body:not(.typora-export) #write p:has(> br:only-child)::before {
 .md-after,
 .md-header-span .md-meta,
 .md-expand .md-meta {
-	color: var(--lucy-base-50) !important;
+	color: var(--lucy-text-subtle) !important;
 	text-shadow: none !important;
 }
 
 #write del,
 #write s,
 .cm-strikethrough {
-	color: var(--lucy-base-50);
+	color: var(--lucy-text-subtle);
 }
 
 /* Typora renders HTML comments as a single .md-comment span. */
@@ -351,7 +352,7 @@ body:not(.typora-export) #write p:has(> br:only-child)::before {
 }
 
 #write li::marker {
-	color: var(--lucy-base-50);
+	color: var(--lucy-text-subtle);
 	font-variant-numeric: tabular-nums;
 }
 
@@ -668,7 +669,7 @@ pre.md-meta-block,
 #typora-source .cm-comment,
 #typora-source .cm-quote,
 #typora-source .cm-hr {
-	color: var(--lucy-base-50);
+	color: var(--lucy-text-subtle);
 }
 
 #typora-source .CodeMirror-activeline-background {
