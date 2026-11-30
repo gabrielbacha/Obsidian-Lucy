@@ -3,11 +3,15 @@
 A clean, spacious, Notion-inspired theme designed for clear thinking in [Obsidian](https://obsidian.md), [Typora](https://typora.io), and [Zed](https://zed.dev).
 
 <div align="center">
-  <h3>Created by <a href="https://github.com/gabrielbacha">Gabriel Bacha</a></h3>
+  <h3>Made by <a href="https://www.gabrielbacha.com/?utm_source=obsidian_community&amp;utm_medium=referral&amp;utm_campaign=obsidian_assets&amp;utm_content=lucy_theme_readme_header">Gabriel Bacha</a> at <a href="https://mindfulapps.xyz/?utm_source=obsidian_community&amp;utm_medium=referral&amp;utm_campaign=obsidian_assets&amp;utm_content=lucy_theme_readme_header">Mindful Apps</a></h3>
   <p>
-    <a href="https://www.gabrielbacha.com/?utm_source=obsidian_community&amp;utm_medium=referral&amp;utm_campaign=obsidian_assets&amp;utm_content=lucy_theme_readme_header"><strong>Visit gabrielbacha.com</strong></a>
+    <a href="https://mindfulapps.xyz/lucy/?utm_source=obsidian_community&amp;utm_medium=referral&amp;utm_campaign=obsidian_assets&amp;utm_content=lucy_theme_readme_header"><strong>Theme page</strong></a>
     &nbsp;·&nbsp;
-    <a href="https://obsidian.md/plugins?search=Gabriel%20Bacha"><strong>Explore more Obsidian plugins</strong></a>
+    <a href="https://community.obsidian.md/themes/lucy"><strong>Obsidian Community</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://basestudio.dev/?utm_source=obsidian_community&amp;utm_medium=referral&amp;utm_campaign=obsidian_assets&amp;utm_content=lucy_theme_readme_header"><strong>BaseStudio</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://mindfulapps.xyz/obsidian/?utm_source=obsidian_community&amp;utm_medium=referral&amp;utm_campaign=obsidian_assets&amp;utm_content=lucy_theme_readme_header"><strong>More Obsidian plugins</strong></a>
     &nbsp;·&nbsp;
     <a href="https://github.com/gabrielbacha/Obsidian-Lucy/issues/new?template=feature_request.yml"><strong>Request a feature</strong></a>
   </p>
@@ -128,11 +132,15 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 <div align="center">
-  <h3>Created by <a href="https://github.com/gabrielbacha">Gabriel Bacha</a></h3>
+  <h3>Made by <a href="https://www.gabrielbacha.com/?utm_source=obsidian_community&amp;utm_medium=referral&amp;utm_campaign=obsidian_assets&amp;utm_content=lucy_theme_readme_footer">Gabriel Bacha</a> at <a href="https://mindfulapps.xyz/?utm_source=obsidian_community&amp;utm_medium=referral&amp;utm_campaign=obsidian_assets&amp;utm_content=lucy_theme_readme_footer">Mindful Apps</a></h3>
   <p>
-    <a href="https://www.gabrielbacha.com/?utm_source=obsidian_community&amp;utm_medium=referral&amp;utm_campaign=obsidian_assets&amp;utm_content=lucy_theme_readme_header"><strong>Visit gabrielbacha.com</strong></a>
+    <a href="https://mindfulapps.xyz/lucy/?utm_source=obsidian_community&amp;utm_medium=referral&amp;utm_campaign=obsidian_assets&amp;utm_content=lucy_theme_readme_footer"><strong>Theme page</strong></a>
     &nbsp;·&nbsp;
-    <a href="https://obsidian.md/plugins?search=Gabriel%20Bacha"><strong>Explore more Obsidian plugins</strong></a>
+    <a href="https://community.obsidian.md/themes/lucy"><strong>Obsidian Community</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://basestudio.dev/?utm_source=obsidian_community&amp;utm_medium=referral&amp;utm_campaign=obsidian_assets&amp;utm_content=lucy_theme_readme_footer"><strong>BaseStudio</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://mindfulapps.xyz/obsidian/?utm_source=obsidian_community&amp;utm_medium=referral&amp;utm_campaign=obsidian_assets&amp;utm_content=lucy_theme_readme_footer"><strong>More Obsidian plugins</strong></a>
     &nbsp;·&nbsp;
     <a href="https://github.com/gabrielbacha/Obsidian-Lucy/issues/new?template=feature_request.yml"><strong>Request a feature</strong></a>
   </p>
