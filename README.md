@@ -129,6 +129,17 @@ If you encounter any issues, have feature requests, or want to contribute improv
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
+## More Obsidian tools by Gabriel Bacha
+
+- **[Better Search](https://mindfulapps.xyz/better-search/?utm_source=obsidian_community&utm_medium=referral&utm_campaign=obsidian_assets&utm_content=lucy_readme_crosslink)** — VS Code-style typo-tolerant fuzzy search with grouped matches and live preview.
+- **[Bases Visuals](https://mindfulapps.xyz/bases-visuals/?utm_source=obsidian_community&utm_medium=referral&utm_campaign=obsidian_assets&utm_content=lucy_readme_crosslink)** — Notion-style pill colors, conditional formatting, and reusable layouts for Obsidian Bases.
+- **[Folder Toolkit](https://mindfulapps.xyz/folder-toolkit/?utm_source=obsidian_community&utm_medium=referral&utm_campaign=obsidian_assets&utm_content=lucy_readme_crosslink)** — Folder and note colors, cascading subtree borders, hiding, and temporary Focus Mode.
+- **[Prose Toolkit](https://mindfulapps.xyz/prose-toolkit/?utm_source=obsidian_community&utm_medium=referral&utm_campaign=obsidian_assets&utm_content=lucy_readme_crosslink)** — Sentence-level navigation, formatting, and Markdown highlight extraction.
+- **[Section Variants](https://mindfulapps.xyz/section-variants/?utm_source=obsidian_community&utm_medium=referral&utm_campaign=obsidian_assets&utm_content=lucy_readme_crosslink)** — Switch and compare parallel versions of Markdown sections inside one note.
+- **[Run in Background](https://mindfulapps.xyz/run-in-background/?utm_source=obsidian_community&utm_medium=referral&utm_campaign=obsidian_assets&utm_content=lucy_readme_crosslink)** — Keep desktop Obsidian vaults in the background or system tray so Sync continues.
+- **[Trash Explorer for Sync](https://mindfulapps.xyz/trash-explorer-for-sync/?utm_source=obsidian_community&utm_medium=referral&utm_campaign=obsidian_assets&utm_content=lucy_readme_crosslink)** — Search, filter, preview, and restore files deleted through Obsidian Sync.
+- **[BaseStudio](https://basestudio.dev/?utm_source=obsidian_community&utm_medium=referral&utm_campaign=obsidian_assets&utm_content=lucy_readme_crosslink)** — Local database app (tables, boards, calendars, timelines, CLI & MCP) built on Obsidian Bases and plain Markdown.
+
 ---
 
 <div align="center">
