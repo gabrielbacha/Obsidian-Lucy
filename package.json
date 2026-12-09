@@ -1,6 +1,6 @@
 {
 	"name": "obsidian-lucy",
-	"version": "1.0.13",
+	"version": "1.0.14",
 	"description": "A clean, spacious, Notion-inspired theme for clear thinking in Obsidian.",
 	"main": "theme.css",
 	"scripts": {
