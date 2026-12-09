@@ -24,12 +24,13 @@ body {
   --h1-line-color: color-mix(in srgb, var(--color-accent) 10%, rgba(70, 70, 70, 0.3));
   --h2-line-color: color-mix(in srgb, var(--color-accent) 10%, rgba(150, 150, 150, 0.5));
 
-  --h1-text-color: color-mix(in srgb, var(--color-accent) 65%, var(--color-base-100));
-  --h2-text-color: color-mix(in srgb, var(--color-accent) 85%, var(--color-base-100));
-  --h3-text-color: color-mix(in srgb, var(--color-accent) 100%, transparent);
-  --h4-text-color: color-mix(in srgb, var(--color-accent) 45%, var(--color-base-100));
-  --h5-text-color: color-mix(in srgb, var(--color-accent) 80%, var(--color-base-70));
-  --h6-text-color: color-mix(in srgb, var(--color-accent) 70%, var(--color-base-60));
+  /* H1 is the darkest, H6 the lightest. Same hue and saturation as the accent; lightness moves one even step per level. */
+  --h1-text-color: oklch(from var(--color-accent) 0.32 c h);
+  --h2-text-color: oklch(from var(--color-accent) 0.36 c h);
+  --h3-text-color: oklch(from var(--color-accent) 0.4 c h);
+  --h4-text-color: oklch(from var(--color-accent) 0.44 c h);
+  --h5-text-color: oklch(from var(--color-accent) 0.48 c h);
+  --h6-text-color: oklch(from var(--color-accent) 0.52 c h);
 
   --code-normal: #bb3535;
   --text-highlight-bg: rgba(255, 208, 0, 0.4);
@@ -84,12 +85,13 @@ body {
   --h1-line-color: color-mix(in srgb, var(--color-accent) 10%, rgba(255, 255, 255, 0.15));
   --h2-line-color: color-mix(in srgb, var(--color-accent) 10%, rgba(255, 255, 255, 0.2));
 
-  --h1-text-color: color-mix(in srgb, var(--color-accent) 65%, var(--color-base-100));
-  --h2-text-color: color-mix(in srgb, var(--color-accent) 85%, var(--color-base-100));
-  --h3-text-color: color-mix(in srgb, var(--color-accent) 100%, transparent);
-  --h4-text-color: color-mix(in srgb, var(--color-accent) 45%, var(--color-base-100));
-  --h5-text-color: color-mix(in srgb, var(--color-accent) 50%, var(--color-base-100));
-  --h6-text-color: color-mix(in srgb, var(--color-accent) 55%, var(--color-base-100));
+  /* H1 is the lightest, H6 the dimmest. Same hue and saturation as the accent; lightness moves one even step per level. */
+  --h1-text-color: oklch(from var(--color-accent) 0.82 c h);
+  --h2-text-color: oklch(from var(--color-accent) 0.79 c h);
+  --h3-text-color: oklch(from var(--color-accent) 0.76 c h);
+  --h4-text-color: oklch(from var(--color-accent) 0.73 c h);
+  --h5-text-color: oklch(from var(--color-accent) 0.7 c h);
+  --h6-text-color: oklch(from var(--color-accent) 0.67 c h);
 
   --code-normal: #ff7373;
   --text-highlight-bg: rgba(255, 208, 0, 0.25);
